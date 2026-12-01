@@ -1,0 +1,19 @@
+[
+  {
+    "env_name": "PickPlaceCounterToCabinet",
+    "layout_id": 11,
+    "style_id": 14,
+    "seed": 7,
+    "step_budget": 300,
+    "success": false,
+    "video": "replays/7.mp4"
+  },
+  {
+    "env_name": "PickPlaceCounterToCabinet",
+    "layout_id": 11,
+    "style_id": 14,
+    "seed": 8,
+    "step_budget": 300,
+    "success": true
+  }
+]
