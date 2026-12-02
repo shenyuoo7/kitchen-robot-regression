@@ -2,25 +2,19 @@
 
 为厨房取物入柜任务比较两版策略，在相同布局、风格和运行预算下逐回合核对。报告同时展示成功数与具体退化种子，解决总成功率持平时难以发现局部退化的问题。
 
-**[查看核心源码 · `scene_regression.py`](scene_regression.py)**
+## 系统源码
 
-[test_portfolio.py](test_portfolio.py) · [baseline.json](baseline.json) · [candidate.json](candidate.json)
+系统采用 [robocasa](https://github.com/robocasa/robocasa/tree/e1e5355827e76b937255d252d053017e9a225bbd) 的源码快照，点击下列目录或文件即可查看实现。
 
-## 快速运行
+- [厨房场景与机器人任务](robocasa)
+- [仿真回归](tests)
+- [运行文档](docs)
 
-在本仓库根目录运行。环境要求：Python 3.11 或更高版本。
+[原工程构建与运行说明](README.upstream.md)
 
-```sh
-python scene_regression.py baseline.json candidate.json
-python -B -m unittest discover -s . -v
-```
+## 本仓库扩展
 
-## 验证范围
+**[查看核心源码 · `scene_regression.py`](project-extensions/kitchen-robot-regression/scene_regression.py)**
 
-离线对照两组各有两个回合的合成记录，两版均成功一次。按种子配对发现，种子 7 从成功变为失败，种子 8 从失败变为成功，两项变化在总成功数中相互抵消。
+[扩展说明、输入样例及运行步骤](project-extensions/kitchen-robot-regression/README.md)。运行其中命令前，将当前目录切换到 `project-extensions/kitchen-robot-regression`。
 
-[输入格式、接口说明与更多用法](IMPLEMENTATION.md)
-
-## 接口与来源
-
-接口或数据格式参考 robocasa。[来源与对应版本](UPSTREAM.md)
