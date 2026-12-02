@@ -3,8 +3,8 @@
 Run the sample comparison from the repo root.
 
 ```bash
-python portfolio/scene_regression.py portfolio/baseline.json portfolio/candidate.json
-python -B -m unittest discover -s portfolio -v
+python scene_regression.py baseline.json candidate.json
+python -B -m unittest discover -s . -v
 ```
 
 For captured rollout results, record the task passed to the RoboCasa environment, its layout and style IDs, seed, step budget, and Boolean success, plus an optional video path. Pass the seed and the single layout/style combination to `create_env` and record the evaluator's `info["success"]`. Set the optional `initial_state_id` to a hash of the captured reset state in both runs when an exact reset check is needed. The sample rows and video paths are synthetic; this tool consumes results without running the simulator.

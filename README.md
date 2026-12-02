@@ -1,8 +1,26 @@
-# 厨房服务机器人任务回归与失败回放平台
+# RoboCasa 厨房操作策略逐回合回归评测系统
 
-给机器人换一个策略版本后，研发希望知道它在哪些厨房布局退化，是没拿起来、碰掉了物体，还是放错了位置。
+为厨房取物入柜任务比较两版策略，在相同布局、风格和运行预算下逐回合核对。报告同时展示成功数与具体退化种子，解决总成功率持平时难以发现局部退化的问题。
 
-[代码、样例和运行方式](portfolio/README.md)
+**[查看核心源码 · `scene_regression.py`](scene_regression.py)**
 
-原工程 https://github.com/robocasa/robocasa ，对应提交为 `e1e5355827e76b937255d252d053017e9a225bbd`。
-需要原工程接口的用例，请检出此版本，将本仓库的 portfolio 目录放在其根目录，再按项目说明运行。
+[test_portfolio.py](test_portfolio.py) · [baseline.json](baseline.json) · [candidate.json](candidate.json)
+
+## 快速运行
+
+在本仓库根目录运行。环境要求：Python 3.11 或更高版本。
+
+```sh
+python scene_regression.py baseline.json candidate.json
+python -B -m unittest discover -s . -v
+```
+
+## 验证范围
+
+离线对照两组各有两个回合的合成记录，两版均成功一次。按种子配对发现，种子 7 从成功变为失败，种子 8 从失败变为成功，两项变化在总成功数中相互抵消。
+
+[输入格式、接口说明与更多用法](IMPLEMENTATION.md)
+
+## 接口与来源
+
+接口或数据格式参考 robocasa。[来源与对应版本](UPSTREAM.md)
