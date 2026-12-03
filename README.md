@@ -18,8 +18,4 @@ python -B -m unittest discover -s . -v
 
 - [查看核心源码 · scene_regression.py](project-extensions/kitchen-robot-regression/scene_regression.py)
 - [厨房场景与机器人任务](robocasa) · [仿真回归](tests) · [运行文档](docs)
-- [接口、输入格式与示例](project-extensions/kitchen-robot-regression/IMPLEMENTATION.md)
-
-## 开源组件与许可
-
-RoboCasa 提供厨房场景与机器人操作任务。 [RoboCasa 固定版本](https://github.com/robocasa/robocasa/tree/e1e5355827e76b937255d252d053017e9a225bbd) · [构建文档](README.upstream.md) · [许可说明](LICENSE)
+- [接口、输入格式与示例](project-extensions/kitchen-robot-regression/IMPLEMENTATION.md) · [RoboCasa 工程文档](README.upstream.md)
